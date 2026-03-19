@@ -1,0 +1,25 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #0f1117;
+  color: #e0e0e0;
+}
+
+:root {
+  --bg-primary: #0f1117;
+  --bg-secondary: #1a1d27;
+  --bg-card: #1e2130;
+  --accent: #4f8ef7;
+  --accent-hover: #3a7de0;
+  --text-primary: #e0e0e0;
+  --text-muted: #7a7f99;
+  --border: #2a2d3e;
+  --danger: #e05555;
+  --success: #3ecf8e;
+  --warning: #f5a623;
+}
